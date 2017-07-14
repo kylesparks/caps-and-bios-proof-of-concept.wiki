@@ -1,1 +1,3 @@
-Welcome to the caps-and-bios-proof-of-concept wiki!
+| Crafter | JavaScript | Ruby | Python | Clojure | Scala | Java |
+| ------- | ---------- | ---- | ------ | ------- | ----- | ---- |
+| [Aaron Lahey] | 3 | 4 | 0 | 3 | 2 | 3 |
